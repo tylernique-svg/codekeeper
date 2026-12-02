@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 13:04:22 UTC",
+  "generated_at": "2026-12-02 12:57:56 UTC",
   "disclaimer": "Unofficial fan resource. Not affiliated with Roblox, Epic Games, Nintendo, The Pokémon Company, Microsoft, Mojang, Supercell, Niantic, or other publishers. Codes expire and can be cancelled. Always confirm on the official redeem page before entering anything. This site does not collect personal information.",
   "games": [
     {
@@ -321,44 +321,6 @@
       "notes": "is_single_use_unique=1 and code_text is empty, by design. Official guide checked 2026-11-21. playgrow.io currently also documents redemption for Grow a Garden 2, a separate experience."
     },
     {
-      "id": 21,
-      "game_id": 4,
-      "game_name": "Dress to Impress",
-      "game_slug": "dress-to-impress",
-      "type": "promo_redeem",
-      "code_text": "3YEARS",
-      "reward": "A new Dress to Impress dress",
-      "platforms": "Roblox — Dress to Impress experience",
-      "region_lock": "unspecified — not stated by official source",
-      "status": "active",
-      "start_date": "2026-11-14",
-      "expiry_date": "2026-12-01",
-      "source_url": "https://x.com/_Dress2Impress/status/2121678165781418392",
-      "source_name": "Official @_Dress2Impress X post (14 November 2026)",
-      "date_checked": "2026-12-01",
-      "redeem_instructions": "During intermission or the dressing phase (not mid-runway), open the Codes / handbag button, enter the code from an official Dress to Impress announcement exactly, and redeem. Merchandise or toy codes are unique — never share or publish those.",
-      "notes": "Last day Dec 1 2026 per official post and DTI wiki; will auto-expire."
-    },
-    {
-      "id": 20,
-      "game_id": 4,
-      "game_name": "Dress to Impress",
-      "game_slug": "dress-to-impress",
-      "type": "promo_redeem",
-      "code_text": "ANNIVERSARY",
-      "reward": "Last year's Dress to Impress anniversary items",
-      "platforms": "Roblox — Dress to Impress experience",
-      "region_lock": "unspecified — not stated by official source",
-      "status": "active",
-      "start_date": "2026-11-14",
-      "expiry_date": "2026-12-01",
-      "source_url": "https://x.com/_Dress2Impress/status/2121678165781418392",
-      "source_name": "Official @_Dress2Impress X post (14 November 2026)",
-      "date_checked": "2026-12-01",
-      "redeem_instructions": "During intermission or the dressing phase (not mid-runway), open the Codes / handbag button, enter the code from an official Dress to Impress announcement exactly, and redeem. Merchandise or toy codes are unique — never share or publish those.",
-      "notes": "Last day Dec 1 2026 per official post and DTI wiki; will auto-expire."
-    },
-    {
       "id": 34,
       "game_id": 4,
       "game_name": "Dress to Impress",
@@ -395,25 +357,6 @@
       "date_checked": "2026-11-21",
       "redeem_instructions": "During intermission or the dressing phase (not mid-runway), open the Codes / handbag button, enter a code from the developer's official announcement exactly, and redeem. Merchandise or toy codes are unique — never share or publish those. Watch official @_Dress2Impress posts for current public codes and their expiry dates.",
       "notes": "Official @_Dress2Impress posts were opened first-hand on 2026-11-21. Verified live codes ANNIVERSARY and 3YEARS (expire 1 December 2026, 11 AM EST) are listed here. Official code RDC2026 was confirmed expired (ended 19 September 2026, 11 AM EST) and is stored as expired. Other official posts without a still-open window stay unverified until they are reconfirmed as still live. Merchandise codes are unique and are never republished here."
-    },
-    {
-      "id": 44,
-      "game_id": 5,
-      "game_name": "Minecraft",
-      "game_slug": "minecraft",
-      "type": "promo_redeem",
-      "code_text": "BFCM30",
-      "reward": "30% off official Minecraft Shop merchandise (not game content; not valid on gift cards or with SALE items; no stacking)",
-      "platforms": "Web: shop.minecraft.net checkout",
-      "region_lock": "unspecified — not stated by official source",
-      "status": "active",
-      "start_date": "2026-11-16",
-      "expiry_date": "2026-12-01",
-      "source_url": "https://minecraftshop.com/pages/promotional-disclaimers",
-      "source_name": null,
-      "date_checked": "2026-12-01",
-      "redeem_instructions": null,
-      "notes": "Official Minecraft Shop terms confirm ends 12/1/26 11:59pm PST; expires today."
     },
     {
       "id": 8,
