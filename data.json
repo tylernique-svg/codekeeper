@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 13:00:18 UTC",
+  "generated_at": "2026-12-05 13:05:15 UTC",
   "disclaimer": "Unofficial fan resource. Not affiliated with Roblox, Epic Games, Nintendo, The Pokémon Company, Microsoft, Mojang, Supercell, Niantic, or other publishers. Codes expire and can be cancelled. Always confirm on the official redeem page before entering anything. This site does not collect personal information.",
   "games": [
     {
@@ -359,6 +359,25 @@
       "notes": "Official @_Dress2Impress posts were opened first-hand on 2026-11-21. Verified live codes ANNIVERSARY and 3YEARS (expire 1 December 2026, 11 AM EST) are listed here. Official code RDC2026 was confirmed expired (ended 19 September 2026, 11 AM EST) and is stored as expired. Other official posts without a still-open window stay unverified until they are reconfirmed as still live. Merchandise codes are unique and are never republished here."
     },
     {
+      "id": 48,
+      "game_id": 5,
+      "game_name": "Minecraft",
+      "game_slug": "minecraft",
+      "type": "promo_redeem",
+      "code_text": "ALWAYSFROSTY",
+      "reward": "Free Snow Golem Cape (Minecraft Dungeons II code; cape also appears in Minecraft Java and Bedrock on the same Microsoft account). Requires owning Minecraft Dungeons II (E10+). One redemption per account; supplies limited.",
+      "platforms": "Minecraft Dungeons II (redeem in game); Minecraft Java/Bedrock (appears)",
+      "region_lock": "global; geography/country limits may apply (see official terms)",
+      "status": "active",
+      "start_date": "2026-12-01",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://www.minecraft.net/en-us/article/the-humblers-awaken-out-today",
+      "source_name": null,
+      "date_checked": "2026-12-05",
+      "redeem_instructions": null,
+      "notes": "Official Minecraft.net post 2026-12-01. Redeem in Dungeons II with linked Microsoft account. Single account entitlement; not a unique/gift code."
+    },
+    {
       "id": 8,
       "game_id": 5,
       "game_name": "Minecraft",
@@ -376,6 +395,25 @@
       "date_checked": "2026-12-04",
       "redeem_instructions": "If you received a 5x5 code with a participating purchase or event, redeem it at minecraft.net/redeem by the deadline printed for that offer. Officially listed deadlines on 2026-11-14 include: Mattel, Razer, PDP Time Flies tee, Swarovski crystal, Ice Cream Heartbrand Chill Arm, Dole Pineapple Hoodie, and Kamishimo and Tabi Socks Character Creator items — redeem by December 31, 2026. LEGO x Minecraft exclusive DLC — redeem by December 31, 2029. Tubbo's Toy Pack Add-On (Twitch/TikTok Watch Time Quest codes) — redeem by December 31, 2026. Minecraft Experience Cape — redeem no later than 60 days after the Experience closing date in the tour city you attended. Minecraft Dungeons II / Domino's in-game items are directed to Minecraft.net/dominos (redeem by December 31, 2027).",
       "notes": "These are official program windows, not a public shared code. Individual 5x5 strings are unique and are not stored."
+    },
+    {
+      "id": 49,
+      "game_id": 5,
+      "game_name": "Minecraft",
+      "game_slug": "minecraft",
+      "type": "perk",
+      "code_text": null,
+      "reward": "Hero Cape: free for players with Minecraft Dungeons save data who then play Minecraft Dungeons II on the same Microsoft account; also appears in Minecraft Java/Bedrock. No code to type.",
+      "platforms": "Minecraft Dungeons II; Minecraft Java/Bedrock",
+      "region_lock": "global",
+      "status": "active",
+      "start_date": null,
+      "expiry_date": "2026-12-31",
+      "source_url": "https://help.minecraft.net/hc/en-us/articles/48745057275661-Minecraft-Dungeons-II-Capes-and-Cosmetic-Rewards",
+      "source_name": null,
+      "date_checked": "2026-12-05",
+      "redeem_instructions": null,
+      "notes": "Official Minecraft Help; promotion runs through 2026-12-31."
     },
     {
       "id": 7,
@@ -411,7 +449,7 @@
       "expiry_date": "2027-01-07",
       "source_url": "https://www.pokemon.com/us/news/get-stylish-and-cozy-furniture-sets-as-pokemon-pokopia-mystery-gifts",
       "source_name": "pokemon.com news (official)",
-      "date_checked": "2026-12-04",
+      "date_checked": "2026-12-05",
       "redeem_instructions": "Visit the PC at any Pokémon Center in Pokémon Pokopia. Select Get Items, then Mystery Gifts, then Get with Code/Password, and enter CELEBRATE30TH.",
       "notes": "Official 30th-anniversary Mystery Gift, reconfirmed on pokemon.com on 2026-11-21; still listed through January 7, 2027. A second furniture set (warm cozy) is scheduled for December 10, 2026–February 4, 2027; official page says that code will be available soon — not invented here."
     },
@@ -430,9 +468,9 @@
       "expiry_date": "2027-02-04",
       "source_url": "https://www.pokemon.com/us/news/get-stylish-and-cozy-furniture-sets-as-pokemon-pokopia-mystery-gifts",
       "source_name": "pokemon.com news (official)",
-      "date_checked": "2026-12-04",
+      "date_checked": "2026-12-05",
       "redeem_instructions": "The official page says this set will be claimable between December 10, 2026 and February 4, 2027 using a code that will be available soon. Check pokemon.com — do not use guessed codes.",
-      "notes": "No code string published as of 2026-12-04. Official pokemon.com says warm cozy set runs Dec 10, 2026 to Feb 4, 2027 with code announced Dec 10 (same password as Shiny Yveltal). Do not invent the code."
+      "notes": "Official page 2026-12-05: warm cozy set claimable Dec 10 2026-Feb 4 2027; code still 'available soon'. Do not add code until published."
     },
     {
       "id": 38,
@@ -468,7 +506,7 @@
       "expiry_date": "2027-01-07",
       "source_url": "https://www.pokemon.com/us/news/get-shiny-xerneas-in-pokemon-legends-z-a-via-mystery-gift",
       "source_name": "pokemon.com news (official)",
-      "date_checked": "2026-12-04",
+      "date_checked": "2026-12-05",
       "redeem_instructions": "Open the main menu, select Link Play, select Mystery Gift, select Get with Code/Password, enter CELEBRATE30TH, and save your game. You have until Thursday, January 7, 2027.",
       "notes": "Official 30th-anniversary Mystery Gift, reconfirmed on pokemon.com on 2026-11-21; still listed through Thursday, January 7, 2027. Same public password also works in Pokémon Pokopia for furniture. Official page and official @Pokemon post (12 November 2026) say Shiny Yveltal distribution starts December 10, 2026; that password has not been published yet."
     },
@@ -484,12 +522,12 @@
       "region_lock": "unspecified — not stated by official source",
       "status": "active",
       "start_date": "2026-12-10",
-      "expiry_date": null,
+      "expiry_date": "2027-02-04",
       "source_url": "https://www.pokemon.com/us/news/get-shiny-xerneas-in-pokemon-legends-z-a-via-mystery-gift",
       "source_name": "pokemon.com news (official)",
-      "date_checked": "2026-12-04",
+      "date_checked": "2026-12-05",
       "redeem_instructions": "Official page: starting December 10, 2026 you will be able to receive Shiny Yveltal. Keep checking pokemon.com for the password. Do not use guessed codes.",
-      "notes": "No password published as of 2026-12-04. Official pokemon.com news and Asia press release (12 Nov 2026) say Shiny Yveltal Mystery Gift starts Dec 10, 2026 (through Feb 4, 2027) with password announced Dec 10 on official Pokemon channels. Do not use guessed codes."
+      "notes": "Official page 2026-12-05: Shiny Yveltal gift starts 2026-12-10, ends 2027-02-04; password to be announced Dec 10. No code yet."
     },
     {
       "id": 36,
@@ -525,7 +563,7 @@
       "expiry_date": null,
       "source_url": "https://scarletviolet.pokemon.com/en-us/events/tracksuit-mystery-gift/",
       "source_name": "Official Pokémon Scarlet and Violet tracksuit Mystery Gift page",
-      "date_checked": "2026-12-03",
+      "date_checked": "2026-12-05",
       "redeem_instructions": "After you can use Mystery Gift (about 1 to 1.5 hours of play, at the first Pokémon Center), press X, open Poké Portal, choose Mystery Gift, then Get with Code/Password, connect to the internet, and enter STRACKSU1T. Use this password in Pokémon Scarlet. The password uses the digit 1, not the letter I. Once per save data. Save after redeeming.",
       "notes": "Official page still said “Available Now” on 2026-11-21. Distribution began Tuesday, July 22, 2025, at 6:00 a.m. PDT. Official page warns distribution may end without prior communication, so this should be rechecked often. A later unofficial list is not the authority; this row uses the official event page only."
     },
@@ -544,7 +582,7 @@
       "expiry_date": null,
       "source_url": "https://scarletviolet.pokemon.com/en-us/events/tracksuit-mystery-gift/",
       "source_name": "Official Pokémon Scarlet and Violet tracksuit Mystery Gift page",
-      "date_checked": "2026-12-03",
+      "date_checked": "2026-12-05",
       "redeem_instructions": "After you can use Mystery Gift (about 1 to 1.5 hours of play, at the first Pokémon Center), press X, open Poké Portal, choose Mystery Gift, then Get with Code/Password, connect to the internet, and enter VTRACKSU1T. Use this password in Pokémon Violet. The password uses the digit 1, not the letter I. Once per save data. Save after redeeming.",
       "notes": "Official page still said “Available Now” on 2026-11-21. Distribution began Tuesday, July 22, 2025, at 6:00 a.m. PDT. Official page warns distribution may end without prior communication, so this should be rechecked often. A later unofficial list is not the authority; this row uses the official event page only."
     },
@@ -620,7 +658,7 @@
       "expiry_date": null,
       "source_url": "https://sac.epicgames.com/overview",
       "source_name": "Official Epic Support-A-Creator overview",
-      "date_checked": "2026-12-03",
+      "date_checked": "2026-12-05",
       "redeem_instructions": "Creator codes do not unlock free skins or V-Bucks. To support a creator you already trust: in-game, open the Shop tab, select Support-A-Creator, enter the code the creator published, search, and wait for the confirmation check mark. On the web Item Shop, use the star banner, enter the code, and apply. A player's selection lasts 14 days and can then be re-entered; that window is not the code expiring. Get the code from the creator's own official channel — this catalog does not list random creator handles. Treat any promise of a bonus just for entering a creator code as a possible scam. Epic Terms prohibit bot software to automate use of licensed products; never auto-redeem.",
       "notes": "No specific third-party creator codes are published here. Official program documentation only."
     },
@@ -658,7 +696,7 @@
       "expiry_date": null,
       "source_url": "https://www.nintendo.com/us/online/nintendo-switch-online/special-offers/",
       "source_name": "Official Nintendo Switch Online Special Offers page",
-      "date_checked": "2026-12-04",
+      "date_checked": "2026-12-05",
       "redeem_instructions": "On your Nintendo Switch or Switch 2 system, open the Nintendo Switch Online section and select Special Offers, then download the Animal Crossing: New Horizons bonus. If the bonus already displays as Purchased in Nintendo eShop, you do not need to redownload it. This is a membership perk, not a typed public code.",
       "notes": "Official page also describes Missions and Rewards (Platinum Points and icon elements) for NSO members via the NSO app. Time-limited November mission details reported only on unofficial blogs were not used as authority."
     },
@@ -726,28 +764,6 @@
       "affiliate_or_redirect": 0,
       "date_checked": "2026-11-30",
       "notes": "Official Xbox/Microsoft Store listing opened 2026-11-14 showed $29.99+ (Everyone 10+). Not on sale. Minecraft Java & Bedrock for PC is not sold on Steam."
-    },
-    {
-      "id": 10,
-      "game_id": 5,
-      "game_name": "Minecraft",
-      "game_slug": "minecraft",
-      "store": "Minecraft Marketplace (Block Friday)",
-      "region": "global",
-      "edition": "Bedrock Marketplace content (not the base game)",
-      "regular_price": null,
-      "sale_price": null,
-      "currency": "USD",
-      "discount_pct": 33.0,
-      "start_date": "2026-11-24",
-      "end_date": "2026-12-04",
-      "status": "active",
-      "source_url": "https://www.minecraft.net/en-us/article/block-friday-2026",
-      "deal_url": null,
-      "source": null,
-      "affiliate_or_redirect": 0,
-      "date_checked": "2026-12-04",
-      "notes": "Official Mojang sale: hundreds of Marketplace items 33% off plus daily doorbusters, 10am PT Nov 24 to 10am PT Dec 4 2026. Requires Minecraft: Bedrock Edition (sold separately). Item prices vary; no single price. Reconfirmed Dec 1. Rechecked 2026-12-04: official article says Block Friday 2026 runs Nov 24 10am PT to Dec 4 10am PT (1pm ET today); expire after it ends."
     },
     {
       "id": 3,
@@ -878,7 +894,7 @@
       "deal_url": "https://www.nintendo.com/us/store/products/animal-crossing-new-horizons-switch/",
       "source": "official_store",
       "affiliate_or_redirect": 0,
-      "date_checked": "2026-12-04",
+      "date_checked": "2026-12-05",
       "notes": "Official US Nintendo store product page (schema price $59.99) opened 2026-11-14. Not on sale."
     },
     {
@@ -900,7 +916,7 @@
       "deal_url": "https://animalcrossing.nintendo.com/new-horizons/buy/",
       "source": "official_store",
       "affiliate_or_redirect": 0,
-      "date_checked": "2026-12-04",
+      "date_checked": "2026-12-05",
       "notes": "Official Animal Crossing buy page listed the Switch 2 Edition digital version at USD $64.99 MSRP on 2026-11-14. Not on sale."
     }
   ],
