@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09 13:10:42 UTC",
+  "generated_at": "2026-12-10 12:59:14 UTC",
   "disclaimer": "Unofficial fan resource. Not affiliated with Roblox, Epic Games, Nintendo, The Pokémon Company, Microsoft, Mojang, Supercell, Niantic, or other publishers. Codes expire and can be cancelled. Always confirm on the official redeem page before entering anything. This site does not collect personal information.",
   "games": [
     {
@@ -226,25 +226,6 @@
   ],
   "codes": [
     {
-      "id": 50,
-      "game_id": 1,
-      "game_name": "Roblox",
-      "game_slug": "roblox",
-      "type": "perk",
-      "code_text": null,
-      "reward": "Plus Days: opt in to free Roblox Plus for 10% off eligible Robux purchases, one free private server per game, profile themes (account >7 days old; Plus Days tab on mobile/desktop only; under-13s opt in via Plus page). No code needed.",
-      "platforms": "Roblox (mobile/desktop)",
-      "region_lock": "Where Roblox Plus is available",
-      "status": "active",
-      "start_date": "2026-12-03",
-      "expiry_date": "2026-12-09",
-      "source_url": "https://devforum.roblox.com/t/introducing-plus-days-december-3-7/5012637",
-      "source_name": null,
-      "date_checked": "2026-12-09",
-      "redeem_instructions": null,
-      "notes": "Official Roblox DevForum announced free Roblox Plus opt-in for Dec 3-7, 2026. Official @Roblox X post (Dec 7, 2026, 7:03 PM ET) extended Plus Days: 'we're keeping it going through dec 9' with two more days of free Plus. Account must be 7+ days old and in a region where Plus is available. No typed code. Extension source: https://x.com/Roblox/status/2130090942933721404"
-    },
-    {
       "id": 1,
       "game_id": 1,
       "game_name": "Roblox",
@@ -259,7 +240,7 @@
       "expiry_date": null,
       "source_url": "https://en.help.roblox.com/hc/en-us/articles/360029650831-How-Do-I-Redeem-a-Promo-Code",
       "source_name": "Roblox Support",
-      "date_checked": "2026-12-09",
+      "date_checked": "2026-12-10",
       "redeem_instructions": "Log in at roblox.com on the account that should receive the item. Open https://www.roblox.com/redeem, enter the code exactly, and select Redeem. Official help says a successful code may grant Credit, Robux, or a virtual item depending on the type of code you already have. Promo codes may expire or only be active briefly. Never share unique gift-card numbers. Ignore any site that promises free Robux generators — those are scams.",
       "notes": "Official pages still do not publish a shareable platform-wide promo-code list. Rechecked 2026-11-21: official Roblox help still explains how to redeem but names no current public promo string, and no official @Roblox post in 2026 was found announcing a live public promo code (search covered promo / promocode / redeem / SPIDERCOLA). Never share unique gift-card numbers. Sites promising free Robux generators are scams."
     },
@@ -392,7 +373,7 @@
       "expiry_date": "2026-12-31",
       "source_url": "https://www.minecraft.net/en-us/article/the-humblers-awaken-out-today",
       "source_name": null,
-      "date_checked": "2026-12-09",
+      "date_checked": "2026-12-10",
       "redeem_instructions": null,
       "notes": "Official Minecraft.net post 2026-12-01. Redeem in Dungeons II with linked Microsoft account. Single account entitlement; not a unique/gift code."
     },
@@ -449,7 +430,7 @@
       "expiry_date": null,
       "source_url": "https://www.minecraft.net/en-us/redeem",
       "source_name": "Official Minecraft redeem page",
-      "date_checked": "2026-12-09",
+      "date_checked": "2026-12-10",
       "redeem_instructions": "Go to https://www.minecraft.net/en-us/redeem, enter the 25-digit (5x5) code from your card, receipt, email, or event, sign in with the correct Microsoft account, and confirm. Codes can be used once. Double-check lookalike characters (O/0, I/1). If you are redeeming for a child account and see a safety message, see Minecraft Help for enabling a child account to redeem codes. Never post or share a unique code online.",
       "notes": "Most codes on this page are unique entitlements, not public shareable codes."
     },
@@ -468,7 +449,7 @@
       "expiry_date": "2027-01-07",
       "source_url": "https://www.pokemon.com/us/news/get-stylish-and-cozy-furniture-sets-as-pokemon-pokopia-mystery-gifts",
       "source_name": "pokemon.com news (official)",
-      "date_checked": "2026-12-09",
+      "date_checked": "2026-12-10",
       "redeem_instructions": "Visit the PC at any Pokémon Center in Pokémon Pokopia. Select Get Items, then Mystery Gifts, then Get with Code/Password, and enter CELEBRATE30TH.",
       "notes": "Official 30th-anniversary Mystery Gift, reconfirmed on pokemon.com on 2026-11-21; still listed through January 7, 2027. A second furniture set (warm cozy) is scheduled for December 10, 2026–February 4, 2027; official page says that code will be available soon — not invented here."
     },
@@ -487,9 +468,9 @@
       "expiry_date": "2027-02-04",
       "source_url": "https://www.pokemon.com/us/news/get-stylish-and-cozy-furniture-sets-as-pokemon-pokopia-mystery-gifts",
       "source_name": "pokemon.com news (official)",
-      "date_checked": "2026-12-09",
+      "date_checked": "2026-12-10",
       "redeem_instructions": "The official page says this set will be claimable between December 10, 2026 and February 4, 2027 using a code that will be available soon. Check pokemon.com — do not use guessed codes.",
-      "notes": "Official page 2026-12-05: warm cozy set claimable Dec 10 2026-Feb 4 2027; code still 'available soon'. Do not add code until published."
+      "notes": "Official page: warm cozy set claimable Dec 10 2026-Feb 4 2027; code 'available soon'. Rechecked 2026-12-10 07:58 ET: no official code page found yet (pokemon.com news list last item Dec 9; Yveltal page not yet published/blocked to bot). Do not add code until published."
     },
     {
       "id": 38,
@@ -525,7 +506,7 @@
       "expiry_date": "2027-01-07",
       "source_url": "https://www.pokemon.com/us/news/get-shiny-xerneas-in-pokemon-legends-z-a-via-mystery-gift",
       "source_name": "pokemon.com news (official)",
-      "date_checked": "2026-12-09",
+      "date_checked": "2026-12-10",
       "redeem_instructions": "Open the main menu, select Link Play, select Mystery Gift, select Get with Code/Password, enter CELEBRATE30TH, and save your game. You have until Thursday, January 7, 2027.",
       "notes": "Checked 2026-12-06. Shiny Yveltal password (phase 2, Dec 10 2026-Feb 4 2027) will be announced Dec 10; add then."
     },
@@ -544,9 +525,9 @@
       "expiry_date": "2027-02-04",
       "source_url": "https://www.pokemon.com/us/news/get-shiny-xerneas-in-pokemon-legends-z-a-via-mystery-gift",
       "source_name": "pokemon.com news (official)",
-      "date_checked": "2026-12-09",
+      "date_checked": "2026-12-10",
       "redeem_instructions": "Official page: starting December 10, 2026 you will be able to receive Shiny Yveltal. Keep checking pokemon.com for the password. Do not use guessed codes.",
-      "notes": "Official page 2026-12-05: Shiny Yveltal gift starts 2026-12-10, ends 2027-02-04; password to be announced Dec 10. No code yet."
+      "notes": "Official: Shiny Yveltal gift starts 2026-12-10, ends 2027-02-04; password to be announced Dec 10. Rechecked 2026-12-10 morning ET: official password not yet confirmed from a pokemon.com page; aggregator mentions are leads only. No code added."
     },
     {
       "id": 36,
@@ -563,7 +544,7 @@
       "expiry_date": "2027-02-25",
       "source_url": "https://www.pokemon.com/us/news/receive-a-poke-ball-pattern-vivillon-in-pokemon-legends-z-a",
       "source_name": "pokemon.com news (official)",
-      "date_checked": "2026-12-09",
+      "date_checked": "2026-12-10",
       "redeem_instructions": "Open the main menu, select Link Play, select Mystery Gift, then select Get via Internet, and save your game. There is no typed password. You have until Thursday, February 25, 2027, at 5:59 p.m. PST. The Mystery Gift menu unlocks after the Rewards feature in Mable’s Research (about one hour of play). A Nintendo Account is required to go online; a paid Nintendo Switch Online membership is not required. Once per save data.",
       "notes": "Official window stated through Thursday, February 25, 2027, at 5:59 p.m. PST. Also announced on official @Pokemon (6 November 2026). Rechecked official news page 2026-11-21. expiry_date is stored as 2027-02-25; the official clock time is 5:59 p.m. PST that day."
     },
@@ -734,7 +715,7 @@
       "expiry_date": null,
       "source_url": "https://www.nintendo.com/us/online/nintendo-switch-online/special-offers/",
       "source_name": "Official Nintendo Switch Online Special Offers page",
-      "date_checked": "2026-12-09",
+      "date_checked": "2026-12-10",
       "redeem_instructions": "On your Nintendo Switch or Switch 2 system, open the Nintendo Switch Online section and select Special Offers, then download the Animal Crossing: New Horizons bonus. If the bonus already displays as Purchased in Nintendo eShop, you do not need to redownload it. This is a membership perk, not a typed public code.",
       "notes": "Official page also describes Missions and Rewards (Platinum Points and icon elements) for NSO members via the NSO app. Time-limited November mission details reported only on unofficial blogs were not used as authority."
     },
