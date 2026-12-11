@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 12:59:14 UTC",
+  "generated_at": "2026-12-11 13:00:49 UTC",
   "disclaimer": "Unofficial fan resource. Not affiliated with Roblox, Epic Games, Nintendo, The Pokémon Company, Microsoft, Mojang, Supercell, Niantic, or other publishers. Codes expire and can be cancelled. Always confirm on the official redeem page before entering anything. This site does not collect personal information.",
   "games": [
     {
@@ -240,7 +240,7 @@
       "expiry_date": null,
       "source_url": "https://en.help.roblox.com/hc/en-us/articles/360029650831-How-Do-I-Redeem-a-Promo-Code",
       "source_name": "Roblox Support",
-      "date_checked": "2026-12-10",
+      "date_checked": "2026-12-11",
       "redeem_instructions": "Log in at roblox.com on the account that should receive the item. Open https://www.roblox.com/redeem, enter the code exactly, and select Redeem. Official help says a successful code may grant Credit, Robux, or a virtual item depending on the type of code you already have. Promo codes may expire or only be active briefly. Never share unique gift-card numbers. Ignore any site that promises free Robux generators — those are scams.",
       "notes": "Official pages still do not publish a shareable platform-wide promo-code list. Rechecked 2026-11-21: official Roblox help still explains how to redeem but names no current public promo string, and no official @Roblox post in 2026 was found announcing a live public promo code (search covered promo / promocode / redeem / SPIDERCOLA). Never share unique gift-card numbers. Sites promising free Robux generators are scams."
     },
@@ -373,7 +373,7 @@
       "expiry_date": "2026-12-31",
       "source_url": "https://www.minecraft.net/en-us/article/the-humblers-awaken-out-today",
       "source_name": null,
-      "date_checked": "2026-12-10",
+      "date_checked": "2026-12-11",
       "redeem_instructions": null,
       "notes": "Official Minecraft.net post 2026-12-01. Redeem in Dungeons II with linked Microsoft account. Single account entitlement; not a unique/gift code."
     },
@@ -392,7 +392,7 @@
       "expiry_date": "2026-12-31",
       "source_url": "https://www.minecraft.net/en-us/redeem",
       "source_name": "Official Minecraft redeem page",
-      "date_checked": "2026-12-09",
+      "date_checked": "2026-12-11",
       "redeem_instructions": "If you received a 5x5 code with a participating purchase or event, redeem it at minecraft.net/redeem by the deadline printed for that offer. Officially listed deadlines on 2026-11-14 include: Mattel, Razer, PDP Time Flies tee, Swarovski crystal, Ice Cream Heartbrand Chill Arm, Dole Pineapple Hoodie, and Kamishimo and Tabi Socks Character Creator items — redeem by December 31, 2026. LEGO x Minecraft exclusive DLC — redeem by December 31, 2029. Tubbo's Toy Pack Add-On (Twitch/TikTok Watch Time Quest codes) — redeem by December 31, 2026. Minecraft Experience Cape — redeem no later than 60 days after the Experience closing date in the tour city you attended. Minecraft Dungeons II / Domino's in-game items are directed to Minecraft.net/dominos (redeem by December 31, 2027).",
       "notes": "These are official program windows, not a public shared code. Individual 5x5 strings are unique and are not stored."
     },
@@ -411,7 +411,7 @@
       "expiry_date": "2026-12-31",
       "source_url": "https://help.minecraft.net/hc/en-us/articles/48745057275661-Minecraft-Dungeons-II-Capes-and-Cosmetic-Rewards",
       "source_name": null,
-      "date_checked": "2026-12-09",
+      "date_checked": "2026-12-11",
       "redeem_instructions": null,
       "notes": "Official Minecraft Help; promotion runs through 2026-12-31."
     },
@@ -430,7 +430,7 @@
       "expiry_date": null,
       "source_url": "https://www.minecraft.net/en-us/redeem",
       "source_name": "Official Minecraft redeem page",
-      "date_checked": "2026-12-10",
+      "date_checked": "2026-12-11",
       "redeem_instructions": "Go to https://www.minecraft.net/en-us/redeem, enter the 25-digit (5x5) code from your card, receipt, email, or event, sign in with the correct Microsoft account, and confirm. Codes can be used once. Double-check lookalike characters (O/0, I/1). If you are redeeming for a child account and see a safety message, see Minecraft Help for enabling a child account to redeem codes. Never post or share a unique code online.",
       "notes": "Most codes on this page are unique entitlements, not public shareable codes."
     },
@@ -449,9 +449,28 @@
       "expiry_date": "2027-01-07",
       "source_url": "https://www.pokemon.com/us/news/get-stylish-and-cozy-furniture-sets-as-pokemon-pokopia-mystery-gifts",
       "source_name": "pokemon.com news (official)",
-      "date_checked": "2026-12-10",
+      "date_checked": "2026-12-11",
       "redeem_instructions": "Visit the PC at any Pokémon Center in Pokémon Pokopia. Select Get Items, then Mystery Gifts, then Get with Code/Password, and enter CELEBRATE30TH.",
       "notes": "Official 30th-anniversary Mystery Gift, reconfirmed on pokemon.com on 2026-11-21; still listed through January 7, 2027. A second furniture set (warm cozy) is scheduled for December 10, 2026–February 4, 2027; official page says that code will be available soon — not invented here."
+    },
+    {
+      "id": 53,
+      "game_id": 6,
+      "game_name": "Pokémon Pokopia",
+      "game_slug": "pokemon-pokopia",
+      "type": "promo_redeem",
+      "code_text": "ENJ0YH0L1DAYS",
+      "reward": "Warm cozy furniture set: antique chair, chest, table, humidifier, stone fireplace, 10 stained-glass windows (middle)",
+      "platforms": "Nintendo Switch 2",
+      "region_lock": "unspecified — not stated by official source",
+      "status": "active",
+      "start_date": "2026-12-10",
+      "expiry_date": "2027-02-04",
+      "source_url": "https://www.pokemon.com/us/news/get-shiny-yveltal-in-pokemon-legends-z-a-via-mystery-gift",
+      "source_name": null,
+      "date_checked": "2026-12-11",
+      "redeem_instructions": null,
+      "notes": "Same password as Shiny Yveltal in Z-A; item list from Nintendo Wire (lead), official page says furniture bonus in Pokopia. In Pokopia: Pokémon Center PC > Get Items > Mystery Gifts > Get with Code/Password."
     },
     {
       "id": 10,
@@ -468,9 +487,9 @@
       "expiry_date": "2027-02-04",
       "source_url": "https://www.pokemon.com/us/news/get-stylish-and-cozy-furniture-sets-as-pokemon-pokopia-mystery-gifts",
       "source_name": "pokemon.com news (official)",
-      "date_checked": "2026-12-10",
+      "date_checked": "2026-12-11",
       "redeem_instructions": "The official page says this set will be claimable between December 10, 2026 and February 4, 2027 using a code that will be available soon. Check pokemon.com — do not use guessed codes.",
-      "notes": "Official page: warm cozy set claimable Dec 10 2026-Feb 4 2027; code 'available soon'. Rechecked 2026-12-10 07:58 ET: no official code page found yet (pokemon.com news list last item Dec 9; Yveltal page not yet published/blocked to bot). Do not add code until published."
+      "notes": "Phase 2 (Dec 10 2026-Feb 4 2027) password now published: ENJ0YH0L1DAYS; see its own row. Checked 2026-12-11."
     },
     {
       "id": 38,
@@ -487,7 +506,7 @@
       "expiry_date": "2027-01-31",
       "source_url": "https://www.nintendo.com/us/store/products/pokemon-pokopia-switch-2/",
       "source_name": "Official US Nintendo store product page (publisher notification)",
-      "date_checked": "2026-12-09",
+      "date_checked": "2026-12-11",
       "redeem_instructions": "After purchasing Pokémon Pokopia (game-key card or digital), visit a Pokémon Center PC, choose Get Items, then Mystery Gifts, then Get via Internet, and save. There is no typed password. Official store page says you can claim the Ditto rug by Sunday, January 31, 2027. A Nintendo Account is required to go online; a paid Nintendo Switch Online membership is not required. Once per save data.",
       "notes": "Official Nintendo US store product page publisher notification, checked 2026-11-21. This is an early-purchase bonus tied to owning the game, not a shareable serial code."
     },
@@ -506,9 +525,28 @@
       "expiry_date": "2027-01-07",
       "source_url": "https://www.pokemon.com/us/news/get-shiny-xerneas-in-pokemon-legends-z-a-via-mystery-gift",
       "source_name": "pokemon.com news (official)",
-      "date_checked": "2026-12-10",
+      "date_checked": "2026-12-11",
       "redeem_instructions": "Open the main menu, select Link Play, select Mystery Gift, select Get with Code/Password, enter CELEBRATE30TH, and save your game. You have until Thursday, January 7, 2027.",
-      "notes": "Checked 2026-12-06. Shiny Yveltal password (phase 2, Dec 10 2026-Feb 4 2027) will be announced Dec 10; add then."
+      "notes": "Checked 2026-12-11. pokemon.com still lists Shiny Xerneas until Jan 7 2027. Shiny Yveltal password added as separate row."
+    },
+    {
+      "id": 52,
+      "game_id": 7,
+      "game_name": "Pokémon Legends: Z-A",
+      "game_slug": "pokemon-legends-z-a",
+      "type": "promo_redeem",
+      "code_text": "ENJ0YH0L1DAYS",
+      "reward": "Shiny Yveltal (Lv. 100, Modest)",
+      "platforms": "Nintendo Switch, Nintendo Switch 2",
+      "region_lock": "unspecified — not stated by official source",
+      "status": "active",
+      "start_date": "2026-12-10",
+      "expiry_date": "2027-02-04",
+      "source_url": "https://www.pokemon.com/us/news/get-shiny-yveltal-in-pokemon-legends-z-a-via-mystery-gift",
+      "source_name": null,
+      "date_checked": "2026-12-11",
+      "redeem_instructions": null,
+      "notes": "Official pokemon.com post Dec 10 2026. Zeros after J and H, digit one after L. Link Play > Mystery Gift > Get with Code/Password; save game. Rated E10+ (verify on ESRB)."
     },
     {
       "id": 12,
@@ -525,9 +563,9 @@
       "expiry_date": "2027-02-04",
       "source_url": "https://www.pokemon.com/us/news/get-shiny-xerneas-in-pokemon-legends-z-a-via-mystery-gift",
       "source_name": "pokemon.com news (official)",
-      "date_checked": "2026-12-10",
+      "date_checked": "2026-12-11",
       "redeem_instructions": "Official page: starting December 10, 2026 you will be able to receive Shiny Yveltal. Keep checking pokemon.com for the password. Do not use guessed codes.",
-      "notes": "Official: Shiny Yveltal gift starts 2026-12-10, ends 2027-02-04; password to be announced Dec 10. Rechecked 2026-12-10 morning ET: official password not yet confirmed from a pokemon.com page; aggregator mentions are leads only. No code added."
+      "notes": "Phase 2 (Dec 10 2026-Feb 4 2027) password now published: ENJ0YH0L1DAYS; see its own row. Checked 2026-12-11."
     },
     {
       "id": 36,
@@ -544,7 +582,7 @@
       "expiry_date": "2027-02-25",
       "source_url": "https://www.pokemon.com/us/news/receive-a-poke-ball-pattern-vivillon-in-pokemon-legends-z-a",
       "source_name": "pokemon.com news (official)",
-      "date_checked": "2026-12-10",
+      "date_checked": "2026-12-11",
       "redeem_instructions": "Open the main menu, select Link Play, select Mystery Gift, then select Get via Internet, and save your game. There is no typed password. You have until Thursday, February 25, 2027, at 5:59 p.m. PST. The Mystery Gift menu unlocks after the Rewards feature in Mable’s Research (about one hour of play). A Nintendo Account is required to go online; a paid Nintendo Switch Online membership is not required. Once per save data.",
       "notes": "Official window stated through Thursday, February 25, 2027, at 5:59 p.m. PST. Also announced on official @Pokemon (6 November 2026). Rechecked official news page 2026-11-21. expiry_date is stored as 2027-02-25; the official clock time is 5:59 p.m. PST that day."
     },
@@ -715,7 +753,7 @@
       "expiry_date": null,
       "source_url": "https://www.nintendo.com/us/online/nintendo-switch-online/special-offers/",
       "source_name": "Official Nintendo Switch Online Special Offers page",
-      "date_checked": "2026-12-10",
+      "date_checked": "2026-12-11",
       "redeem_instructions": "On your Nintendo Switch or Switch 2 system, open the Nintendo Switch Online section and select Special Offers, then download the Animal Crossing: New Horizons bonus. If the bonus already displays as Purchased in Nintendo eShop, you do not need to redownload it. This is a membership perk, not a typed public code.",
       "notes": "Official page also describes Missions and Rewards (Platinum Points and icon elements) for NSO members via the NSO app. Time-limited November mission details reported only on unofficial blogs were not used as authority."
     },
