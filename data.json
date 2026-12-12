@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 13:00:49 UTC",
+  "generated_at": "2026-12-12 12:58:23 UTC",
   "disclaimer": "Unofficial fan resource. Not affiliated with Roblox, Epic Games, Nintendo, The Pokémon Company, Microsoft, Mojang, Supercell, Niantic, or other publishers. Codes expire and can be cancelled. Always confirm on the official redeem page before entering anything. This site does not collect personal information.",
   "games": [
     {
@@ -449,7 +449,7 @@
       "expiry_date": "2027-01-07",
       "source_url": "https://www.pokemon.com/us/news/get-stylish-and-cozy-furniture-sets-as-pokemon-pokopia-mystery-gifts",
       "source_name": "pokemon.com news (official)",
-      "date_checked": "2026-12-11",
+      "date_checked": "2026-12-12",
       "redeem_instructions": "Visit the PC at any Pokémon Center in Pokémon Pokopia. Select Get Items, then Mystery Gifts, then Get with Code/Password, and enter CELEBRATE30TH.",
       "notes": "Official 30th-anniversary Mystery Gift, reconfirmed on pokemon.com on 2026-11-21; still listed through January 7, 2027. A second furniture set (warm cozy) is scheduled for December 10, 2026–February 4, 2027; official page says that code will be available soon — not invented here."
     },
@@ -466,30 +466,11 @@
       "status": "active",
       "start_date": "2026-12-10",
       "expiry_date": "2027-02-04",
-      "source_url": "https://www.pokemon.com/us/news/get-shiny-yveltal-in-pokemon-legends-z-a-via-mystery-gift",
-      "source_name": null,
-      "date_checked": "2026-12-11",
-      "redeem_instructions": null,
-      "notes": "Same password as Shiny Yveltal in Z-A; item list from Nintendo Wire (lead), official page says furniture bonus in Pokopia. In Pokopia: Pokémon Center PC > Get Items > Mystery Gifts > Get with Code/Password."
-    },
-    {
-      "id": 10,
-      "game_id": 6,
-      "game_name": "Pokémon Pokopia",
-      "game_slug": "pokemon-pokopia",
-      "type": "perk",
-      "code_text": null,
-      "reward": "Upcoming official Mystery Gift: warm cozy furniture set (code to be published on pokemon.com, not yet released)",
-      "platforms": "Nintendo Switch 2",
-      "region_lock": "unspecified — not stated by official source",
-      "status": "active",
-      "start_date": "2026-12-10",
-      "expiry_date": "2027-02-04",
       "source_url": "https://www.pokemon.com/us/news/get-stylish-and-cozy-furniture-sets-as-pokemon-pokopia-mystery-gifts",
-      "source_name": "pokemon.com news (official)",
-      "date_checked": "2026-12-11",
-      "redeem_instructions": "The official page says this set will be claimable between December 10, 2026 and February 4, 2027 using a code that will be available soon. Check pokemon.com — do not use guessed codes.",
-      "notes": "Phase 2 (Dec 10 2026-Feb 4 2027) password now published: ENJ0YH0L1DAYS; see its own row. Checked 2026-12-11."
+      "source_name": null,
+      "date_checked": "2026-12-12",
+      "redeem_instructions": null,
+      "notes": "Confirmed on official pokemon.com Nov 12 2026 page: warm cozy furniture set, claimable Dec 10 2026-Feb 4 2027 via PC > Get Items > Mystery Gifts > Get with Code/Password. Checked 2026-12-12."
     },
     {
       "id": 38,
