@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 12:58:23 UTC",
+  "generated_at": "2026-12-13 13:02:56 UTC",
   "disclaimer": "Unofficial fan resource. Not affiliated with Roblox, Epic Games, Nintendo, The Pokémon Company, Microsoft, Mojang, Supercell, Niantic, or other publishers. Codes expire and can be cancelled. Always confirm on the official redeem page before entering anything. This site does not collect personal information.",
   "games": [
     {
@@ -321,23 +321,23 @@
       "notes": "is_single_use_unique=1 and code_text is empty, by design. Official guide checked 2026-11-21. playgrow.io currently also documents redemption for Grow a Garden 2, a separate experience."
     },
     {
-      "id": 34,
+      "id": 54,
       "game_id": 4,
       "game_name": "Dress to Impress",
       "game_slug": "dress-to-impress",
-      "type": "perk",
-      "code_text": null,
-      "reward": "2024 and 2025 Halloween quests are available again until the Winter Update (no typed code)",
-      "platforms": "Roblox — Dress to Impress experience",
+      "type": "promo_redeem",
+      "code_text": "SNOWBALL",
+      "reward": "Snowball puppy pet (Winter Update)",
+      "platforms": "Roblox (Dress to Impress, redeem in game via handbag Codes button)",
       "region_lock": "unspecified — not stated by official source",
       "status": "active",
-      "start_date": "2026-11-05",
-      "expiry_date": "2026-12-12",
-      "source_url": "https://x.com/_Dress2Impress/status/2118448667866923135",
-      "source_name": "Official @_Dress2Impress X post (5 November 2026)",
-      "date_checked": "2026-12-09",
-      "redeem_instructions": "In Dress to Impress, play the returned 2024 and 2025 Halloween quests while the official window is open. There is no typed redeem code. The official post said these quests will be available until the Winter Update; that update’s date was not stated.",
-      "notes": "Official announcement checked 2026-11-21. Later official posts (including the 14 November anniversary codes post) did not end this window. Expiry stays blank until an official Winter Update end date is published. Official @_Dress2Impress post 2026-12-05 (https://x.com/_Dress2Impress/status/2129277341037928854) says the Winter Update arrives December 12th, 11AM EST. Recorded expiry_date 2026-12-12 from that official date; the quests stay active until that window passes. Rechecked 2026-12-09: no official post ended the Halloween quests early, and no new DTI code was published."
+      "start_date": "2026-12-12",
+      "expiry_date": null,
+      "source_url": "https://x.com/_Dress2Impress/status/2131452450234360024",
+      "source_name": null,
+      "date_checked": "2026-12-13",
+      "redeem_instructions": null,
+      "notes": "Official @_Dress2Impress Winter Update post (Dec 12) lists NEW CODE SNOWBALL, 'valid through the entire update'. Official reply says available until the Valentines update; no exact end hour published (third-party lists say Dec 31). Re-check for expiry. Roblox T platform; check experience maturity label."
     },
     {
       "id": 6,
@@ -373,7 +373,7 @@
       "expiry_date": "2026-12-31",
       "source_url": "https://www.minecraft.net/en-us/article/the-humblers-awaken-out-today",
       "source_name": null,
-      "date_checked": "2026-12-11",
+      "date_checked": "2026-12-13",
       "redeem_instructions": null,
       "notes": "Official Minecraft.net post 2026-12-01. Redeem in Dungeons II with linked Microsoft account. Single account entitlement; not a unique/gift code."
     },
@@ -392,7 +392,7 @@
       "expiry_date": "2026-12-31",
       "source_url": "https://www.minecraft.net/en-us/redeem",
       "source_name": "Official Minecraft redeem page",
-      "date_checked": "2026-12-11",
+      "date_checked": "2026-12-13",
       "redeem_instructions": "If you received a 5x5 code with a participating purchase or event, redeem it at minecraft.net/redeem by the deadline printed for that offer. Officially listed deadlines on 2026-11-14 include: Mattel, Razer, PDP Time Flies tee, Swarovski crystal, Ice Cream Heartbrand Chill Arm, Dole Pineapple Hoodie, and Kamishimo and Tabi Socks Character Creator items — redeem by December 31, 2026. LEGO x Minecraft exclusive DLC — redeem by December 31, 2029. Tubbo's Toy Pack Add-On (Twitch/TikTok Watch Time Quest codes) — redeem by December 31, 2026. Minecraft Experience Cape — redeem no later than 60 days after the Experience closing date in the tour city you attended. Minecraft Dungeons II / Domino's in-game items are directed to Minecraft.net/dominos (redeem by December 31, 2027).",
       "notes": "These are official program windows, not a public shared code. Individual 5x5 strings are unique and are not stored."
     },
@@ -411,7 +411,7 @@
       "expiry_date": "2026-12-31",
       "source_url": "https://help.minecraft.net/hc/en-us/articles/48745057275661-Minecraft-Dungeons-II-Capes-and-Cosmetic-Rewards",
       "source_name": null,
-      "date_checked": "2026-12-11",
+      "date_checked": "2026-12-13",
       "redeem_instructions": null,
       "notes": "Official Minecraft Help; promotion runs through 2026-12-31."
     },
@@ -449,7 +449,7 @@
       "expiry_date": "2027-01-07",
       "source_url": "https://www.pokemon.com/us/news/get-stylish-and-cozy-furniture-sets-as-pokemon-pokopia-mystery-gifts",
       "source_name": "pokemon.com news (official)",
-      "date_checked": "2026-12-12",
+      "date_checked": "2026-12-13",
       "redeem_instructions": "Visit the PC at any Pokémon Center in Pokémon Pokopia. Select Get Items, then Mystery Gifts, then Get with Code/Password, and enter CELEBRATE30TH.",
       "notes": "Official 30th-anniversary Mystery Gift, reconfirmed on pokemon.com on 2026-11-21; still listed through January 7, 2027. A second furniture set (warm cozy) is scheduled for December 10, 2026–February 4, 2027; official page says that code will be available soon — not invented here."
     },
@@ -468,7 +468,7 @@
       "expiry_date": "2027-02-04",
       "source_url": "https://www.pokemon.com/us/news/get-stylish-and-cozy-furniture-sets-as-pokemon-pokopia-mystery-gifts",
       "source_name": null,
-      "date_checked": "2026-12-12",
+      "date_checked": "2026-12-13",
       "redeem_instructions": null,
       "notes": "Confirmed on official pokemon.com Nov 12 2026 page: warm cozy furniture set, claimable Dec 10 2026-Feb 4 2027 via PC > Get Items > Mystery Gifts > Get with Code/Password. Checked 2026-12-12."
     },
@@ -492,6 +492,25 @@
       "notes": "Official Nintendo US store product page publisher notification, checked 2026-11-21. This is an early-purchase bonus tied to owning the game, not a shareable serial code."
     },
     {
+      "id": 55,
+      "game_id": 6,
+      "game_name": "Pokémon Pokopia",
+      "game_slug": "pokemon-pokopia",
+      "type": "perk",
+      "code_text": null,
+      "reward": "Delibird's Gift Swap holiday event: collect gift boxes on a Dream Island, swap for festive items/decor, host a party (free snowflake party pot, countdown fireworks launcher). Requires game ver 3.0.0+; Switch 2 online for first play.",
+      "platforms": "Nintendo Switch 2",
+      "region_lock": "unspecified — not stated by official source",
+      "status": "active",
+      "start_date": "2026-12-11",
+      "expiry_date": "2027-01-10",
+      "source_url": "https://www.pokemon.com/us/news/delibirds-gift-swap-event-delivers-festive-fun-in-pokemon-pokopia",
+      "source_name": null,
+      "date_checked": "2026-12-13",
+      "redeem_instructions": null,
+      "notes": "Official Pokemon.com news 2026-12-11. Part 1 Dec 11-26, Part 2 Dec 26-Jan 10 (5:00 a.m. start / 4:59 a.m. end, time zone per in-game). Not a typed code. Delibird stays after event."
+    },
+    {
       "id": 11,
       "game_id": 7,
       "game_name": "Pokémon Legends: Z-A",
@@ -506,7 +525,7 @@
       "expiry_date": "2027-01-07",
       "source_url": "https://www.pokemon.com/us/news/get-shiny-xerneas-in-pokemon-legends-z-a-via-mystery-gift",
       "source_name": "pokemon.com news (official)",
-      "date_checked": "2026-12-11",
+      "date_checked": "2026-12-13",
       "redeem_instructions": "Open the main menu, select Link Play, select Mystery Gift, select Get with Code/Password, enter CELEBRATE30TH, and save your game. You have until Thursday, January 7, 2027.",
       "notes": "Checked 2026-12-11. pokemon.com still lists Shiny Xerneas until Jan 7 2027. Shiny Yveltal password added as separate row."
     },
@@ -525,7 +544,7 @@
       "expiry_date": "2027-02-04",
       "source_url": "https://www.pokemon.com/us/news/get-shiny-yveltal-in-pokemon-legends-z-a-via-mystery-gift",
       "source_name": null,
-      "date_checked": "2026-12-11",
+      "date_checked": "2026-12-13",
       "redeem_instructions": null,
       "notes": "Official pokemon.com post Dec 10 2026. Zeros after J and H, digit one after L. Link Play > Mystery Gift > Get with Code/Password; save game. Rated E10+ (verify on ESRB)."
     },
@@ -544,7 +563,7 @@
       "expiry_date": "2027-02-04",
       "source_url": "https://www.pokemon.com/us/news/get-shiny-xerneas-in-pokemon-legends-z-a-via-mystery-gift",
       "source_name": "pokemon.com news (official)",
-      "date_checked": "2026-12-11",
+      "date_checked": "2026-12-13",
       "redeem_instructions": "Official page: starting December 10, 2026 you will be able to receive Shiny Yveltal. Keep checking pokemon.com for the password. Do not use guessed codes.",
       "notes": "Phase 2 (Dec 10 2026-Feb 4 2027) password now published: ENJ0YH0L1DAYS; see its own row. Checked 2026-12-11."
     },
@@ -563,7 +582,7 @@
       "expiry_date": "2027-02-25",
       "source_url": "https://www.pokemon.com/us/news/receive-a-poke-ball-pattern-vivillon-in-pokemon-legends-z-a",
       "source_name": "pokemon.com news (official)",
-      "date_checked": "2026-12-11",
+      "date_checked": "2026-12-13",
       "redeem_instructions": "Open the main menu, select Link Play, select Mystery Gift, then select Get via Internet, and save your game. There is no typed password. You have until Thursday, February 25, 2027, at 5:59 p.m. PST. The Mystery Gift menu unlocks after the Rewards feature in Mable’s Research (about one hour of play). A Nintendo Account is required to go online; a paid Nintendo Switch Online membership is not required. Once per save data.",
       "notes": "Official window stated through Thursday, February 25, 2027, at 5:59 p.m. PST. Also announced on official @Pokemon (6 November 2026). Rechecked official news page 2026-11-21. expiry_date is stored as 2027-02-25; the official clock time is 5:59 p.m. PST that day."
     },
@@ -734,9 +753,9 @@
       "expiry_date": null,
       "source_url": "https://www.nintendo.com/us/online/nintendo-switch-online/special-offers/",
       "source_name": "Official Nintendo Switch Online Special Offers page",
-      "date_checked": "2026-12-11",
+      "date_checked": "2026-12-13",
       "redeem_instructions": "On your Nintendo Switch or Switch 2 system, open the Nintendo Switch Online section and select Special Offers, then download the Animal Crossing: New Horizons bonus. If the bonus already displays as Purchased in Nintendo eShop, you do not need to redownload it. This is a membership perk, not a typed public code.",
-      "notes": "Official page also describes Missions and Rewards (Platinum Points and icon elements) for NSO members via the NSO app. Time-limited November mission details reported only on unofficial blogs were not used as authority."
+      "notes": "Checked 2026-12-13: official NSO Special Offers page reachable; no new Animal Crossing typed code. Nintendo holiday sale (Dec 13-19) is tracked as sales rows."
     },
     {
       "id": 19,
@@ -956,6 +975,50 @@
       "affiliate_or_redirect": 0,
       "date_checked": "2026-12-09",
       "notes": "Official Animal Crossing buy page listed the Switch 2 Edition digital version at USD $64.99 MSRP on 2026-11-14. Not on sale. Official Nintendo news 2026-12-07 (https://www.nintendo.com/us/whatsnew/unwrap-the-savings-with-a-limited-time-offer-on-nintendo-switch-2-nintendo-switch-sports-resort-bundle/) lists Animal Crossing: New Horizons – Nintendo Switch 2 Edition among select Switch 2 games that are $20 off the suggested retail price from Dec 13-19, 2026, at participating retail locations and Nintendo NEW YORK / Nintendo SAN FRANCISCO. Rechecked 2026-12-09: official buy page still lists USD $64.99 MSRP, so the stored price is unchanged and this upcoming retail offer is not treated as a current store sale."
+    },
+    {
+      "id": 12,
+      "game_id": 12,
+      "game_name": "Animal Crossing: New Horizons",
+      "game_slug": "animal-crossing-new-horizons",
+      "store": "Nintendo eShop / participating retailers",
+      "region": "US",
+      "edition": "Nintendo Switch 2 Edition",
+      "regular_price": 64.99,
+      "sale_price": 44.99,
+      "currency": "USD",
+      "discount_pct": 31.0,
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-19",
+      "status": "active",
+      "source_url": "https://www.nintendo.com/us/whatsnew/unwrap-the-savings-with-a-limited-time-offer-on-nintendo-switch-2-nintendo-switch-sports-resort-bundle/",
+      "deal_url": null,
+      "source": null,
+      "affiliate_or_redirect": 0,
+      "date_checked": "2026-12-13",
+      "notes": "$20 off SRP per Nintendo US announcement (Dec 13-19). SRP $64.99 from official animalcrossing.nintendo.com buy page. Confirm final price at checkout."
+    },
+    {
+      "id": 11,
+      "game_id": 12,
+      "game_name": "Animal Crossing: New Horizons",
+      "game_slug": "animal-crossing-new-horizons",
+      "store": "Nintendo eShop / participating retailers",
+      "region": "US",
+      "edition": "Nintendo Switch Edition",
+      "regular_price": 59.99,
+      "sale_price": 39.99,
+      "currency": "USD",
+      "discount_pct": 33.0,
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-19",
+      "status": "active",
+      "source_url": "https://www.nintendo.com/us/whatsnew/unwrap-the-savings-with-a-limited-time-offer-on-nintendo-switch-2-nintendo-switch-sports-resort-bundle/",
+      "deal_url": null,
+      "source": null,
+      "affiliate_or_redirect": 0,
+      "date_checked": "2026-12-13",
+      "notes": "Nintendo US announcement: $20 off suggested retail price of select games Dec 13-19, digital and physical, at participating retailers/Nintendo Store. Sale price = $59.99 SRP minus $20 (arithmetic from official offer); confirm final price at checkout."
     }
   ],
   "tips": [
